@@ -118,6 +118,18 @@
   - Univariate Analysis
   - Bivariate Analysis
   - Multivariate Analysis
+- **Data Preprocessing & Feature Engineering**
+  - Train-Test Split
+  - Handling Missing Values
+    - Numerical Imputation
+    - Categorical Imputation
+- **Statistics & Outlier Detection**
+  - Normal Distribution (Bell Curve)
+  - Standard Deviation (STD)
+  - Empirical Rule (68-95-99.7 Rule)
+  - Z-Score
+  - Interquartile Range (IQR)
+  - Outlier Detection (Z-Score, IQR)
 
 ### 📚 Data Structures
 - Array (1D & 2D)
