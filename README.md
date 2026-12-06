@@ -130,6 +130,7 @@
   - Z-Score
   - Interquartile Range (IQR)
   - Outlier Detection (Z-Score, IQR)
+  - Outlier Capping (Winsorization)
 
 ### 📚 Data Structures
 - Array (1D & 2D)
