@@ -14,7 +14,7 @@
 # 👨‍💻 About Me
 - 🌱 **Problem Solving** and **Competitive Programming** using **C++**
 - 💻 Building **Full-Stack Web Applications** with **MERN** and **Django**
-- 🤖 Exploring AI & Machine Learning, currently practicing EDA and Data Analysis
+- 🤖 Exploring AI & Machine Learning
 - 📫 Email: **raihanakash2003811@gmail.com**
 - 🌍 Portfolio: **[raihan-habib-akash.vercel.app](https://raihan-habib-akash.vercel.app/)**
 
@@ -123,6 +123,10 @@
   - Handling Missing Values
     - Numerical Imputation
     - Categorical Imputation
+  - Feature Encoding
+    - Ordinal Encoding (Ordinal Categories)
+    - One-Hot Encoding (Nominal Categories)
+    - Label Encoding (Target Labels)
 - **Statistics & Outlier Detection**
   - Normal Distribution (Bell Curve)
   - Standard Deviation (STD)
