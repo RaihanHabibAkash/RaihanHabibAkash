@@ -127,6 +127,11 @@
     - Ordinal Encoding (Ordinal Categories)
     - One-Hot Encoding (Nominal Categories)
     - Label Encoding (Target Labels)
+  - Feature Scaling
+    - StandardScaler (Standardization)
+    - MinMaxScaler (Normalization)
+    - RobustScaler
+   - ColumnTransformer
 - **Statistics & Outlier Detection**
   - Normal Distribution (Bell Curve)
   - Standard Deviation (STD)
