@@ -75,6 +75,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib"/>
 <img src="https://cdn.jsdelivr.net/gh/callback-io/allogo@main/public/logos/seaborn/icon.svg" width="48" height="48" alt="Seaborn"/>
 <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="48" height="48" alt="Plotly"/>
+<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="48" height="48" alt="Scikit-learn"/>
 </p>
 
 #### 🎨 Tools
