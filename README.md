@@ -141,6 +141,19 @@
   - Interquartile Range (IQR)
   - Outlier Detection (Z-Score, IQR)
   - Outlier Capping (Winsorization)
+- **Supervised Learning**
+  - Regression
+    - Linear Regression (Simple & Multiple)
+  - Classification
+    - Logistic Regression
+- **Optimization**
+  - Gradient Descent
+- **Model Evaluation**
+  - Regression Metrics: MSE, RMSE, R² Score, MAE
+- **Mathematics for ML**
+  - Derivatives
+  - Partial Derivatives
+  - Probability
 
 ### 📚 Data Structures
 - Array (1D & 2D)
